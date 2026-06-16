@@ -1,0 +1,49 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Conda
+
+.env
+.conda
+.venv
+venv/
+env/
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Model checkpoints
+
+*.ckpt
+*.meta
+*.index
+
+# TensorBoard
+
+logs/
+runs/
+
+# Large outputs
+
+output/
+results/
+predictions/
+
+
+
+
